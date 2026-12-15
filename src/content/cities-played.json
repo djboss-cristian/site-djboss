@@ -1,0 +1,82 @@
+[
+  {
+    "city": "Ribeirão Preto",
+    "state": "SP",
+    "count": 12,
+    "lastShow": "2025-11-15",
+    "lat": -21.1775,
+    "lng": -47.8103
+  },
+  {
+    "city": "Barretos",
+    "state": "SP",
+    "count": 8,
+    "lastShow": "2025-10-20",
+    "lat": -20.5578,
+    "lng": -48.5689
+  },
+  {
+    "city": "Goiânia",
+    "state": "GO",
+    "count": 15,
+    "lastShow": "2025-12-05",
+    "lat": -16.6869,
+    "lng": -49.2648
+  },
+  {
+    "city": "Uberlândia",
+    "state": "MG",
+    "count": 10,
+    "lastShow": "2025-11-28",
+    "lat": -18.9186,
+    "lng": -48.2772
+  },
+  {
+    "city": "São Paulo",
+    "state": "SP",
+    "count": 22,
+    "lastShow": "2025-12-20",
+    "lat": -23.5505,
+    "lng": -46.6333
+  },
+  {
+    "city": "Belo Horizonte",
+    "state": "MG",
+    "count": 9,
+    "lastShow": "2025-09-12",
+    "lat": -19.9167,
+    "lng": -43.9345
+  },
+  {
+    "city": "Brasília",
+    "state": "DF",
+    "count": 7,
+    "lastShow": "2025-10-03",
+    "lat": -15.7975,
+    "lng": -47.8825
+  },
+  {
+    "city": "Campo Grande",
+    "state": "MS",
+    "count": 6,
+    "lastShow": "2025-08-18",
+    "lat": -20.4697,
+    "lng": -54.6201
+  },
+  {
+    "city": "Cuiabá",
+    "state": "MT",
+    "count": 5,
+    "lastShow": "2025-07-25",
+    "lat": -15.6014,
+    "lng": -56.0979
+  },
+  {
+    "city": "Fortaleza",
+    "state": "CE",
+    "count": 4,
+    "lastShow": "2025-06-30",
+    "lat": -3.7319,
+    "lng": -38.5267
+  }
+]

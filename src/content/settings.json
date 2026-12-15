@@ -1,0 +1,136 @@
+{
+  "site": {
+    "name": "DJ BOSS",
+    "tagline": "Megafunk • Agronejo • Energia de Arena",
+    "description": "DJ BOSS — Megafunk e Agronejo. 170M+ views, 3,5M ouvintes mensais, 16 shows por mês. Contrate o show que vira memória no agro.",
+    "url": "https://djboss.com.br",
+    "author": "DJ BOSS",
+    "email": "booking@djboss.com.br",
+    "whatsapp": "5511999999999"
+  },
+  "social": {
+    "instagram": "https://instagram.com/djboss",
+    "tiktok": "https://tiktok.com/@djboss",
+    "youtube": "https://youtube.com/@djboss",
+    "spotify": "https://open.spotify.com/artist/djboss",
+    "facebook": "https://facebook.com/djboss"
+  },
+  "tracking": {
+    "gaMeasurementId": "",
+    "metaPixelId": "",
+    "gtmId": ""
+  },
+  "contact": {
+    "whatsapp": "5511999999999",
+    "email": "booking@djboss.com.br",
+    "managerEmail": "manager@djboss.com.br",
+    "city": "Ribeirão Preto",
+    "state": "SP",
+    "responseTime": "até 24h"
+  },
+  "eventTypes": [
+    { "value": "rodeio", "label": "Rodeio / Festa agro" },
+    { "value": "feira", "label": "Feira / Exposição" },
+    { "value": "casa-noturna", "label": "Casa noturna / Balada" },
+    { "value": "show", "label": "Show / Festival" },
+    { "value": "corporativo", "label": "Corporativo" },
+    { "value": "particular", "label": "Particular" },
+    { "value": "outro", "label": "Outro" }
+  ],
+  "cta": {
+    "bookingText": "Solicitar orçamento →",
+    "presskitText": "Baixar press kit",
+    "fanclubTitle": "Entre pro Fã Clube DJ BOSS",
+    "fanclubDescription": "Wallpapers exclusivos, aviso de show na sua cidade, sorteios e pré-saves. Sem spam.",
+    "showRequestText": "Quero o DJ BOSS na minha cidade!"
+  },
+  "stats": {
+    "views": "170M+",
+    "monthlyListeners": "3,5M",
+    "showsPerMonth": "16",
+    "tour": "Agro"
+  },
+  "hero": {
+    "tagline": "DJ BOSS • MEGAFUNK • AGRONEJO",
+    "headline": "O show que <span class=\"text-[#FF6A1A]\">vira memória</span><br />no agro.",
+    "subtext": "Megafunk e Agronejo com energia de arena. 170M+ views, 3,5M ouvintes mensais, turnê nacional.",
+    "ctaPrimary": "Contratar show →",
+    "ctaSecondary": "Ouvir agora"
+  },
+  "music": {
+    "playlistEmbedUrl": "",
+    "playlistTitle": "Playlist oficial DJ BOSS",
+    "playlistDescription": "Os hits que fazem o agro dançar — atualizada sempre."
+  },
+  "fanclub": {
+    "title": "Entre pro Fã Clube DJ BOSS",
+    "description": "Wallpapers exclusivos, aviso de show na sua cidade, sorteios e pré-saves. Sem spam.",
+    "benefits": [
+      { "icon": "📍", "title": "Aviso de show na sua cidade", "desc": "Fique sabendo antes quando o DJ BOSS chegar perto de você." },
+      { "icon": "🎵", "title": "Pré-save e lançamentos", "desc": "Receba o link do próximo drop e seja o primeiro a ouvir." },
+      { "icon": "🎁", "title": "Wallpapers e sorteios", "desc": "Materiais exclusivos e chances de ganhar ingressos/camarote." },
+      { "icon": "🔥", "title": "Bastidores", "desc": "Conteúdo que não vai pro feed." }
+    ],
+    "inlinePlaceholderName": "Seu nome",
+    "inlinePlaceholderWhatsapp": "WhatsApp",
+    "inlineButtonText": "Entrar pro fã clube",
+    "consentText": "Ao cadastrar você concorda em receber novidades do DJ BOSS. Sem spam."
+  },
+  "map": {
+    "sectionTitle": "Missão pelo Brasil",
+    "headline": "Peça o DJ BOSS na sua cidade",
+    "description": "O mapa mostra onde o show já passou e as cidades mais pedidas pelos fãs. Registre seu pedido — quanto mais gente da sua cidade pedir, mais forte fica a chance de entrar na rota.",
+    "statsLabelPlayed": "cidades tocadas",
+    "statsLabelRequests": "pedidos de fãs",
+    "formTitle": "Quero o DJ BOSS aqui",
+    "formDescription": "Preencha e seu pedido entra no mapa de demanda. A gente te avisa quando tiver show perto.",
+    "formNamePlaceholder": "Seu nome",
+    "formNameLabel": "Seu nome",
+    "formWhatsappPlaceholder": "(11) 99999-9999",
+    "formWhatsappLabel": "WhatsApp (opcional)",
+    "formCityPlaceholder": "Sua cidade",
+    "formCityLabel": "Sua cidade",
+    "formUfPlaceholder": "SP",
+    "formUfLabel": "UF",
+    "formSubmitText": "Pedir show na minha cidade 🔥",
+    "formLoadingText": "Enviando...",
+    "mapLegendPlayed": "Cidades onde já tocou",
+    "mapLegendNext": "Sua cidade pode ser a próxima",
+    "rankingTitle": "Cidades mais pedidas",
+    "whatsAppTip": "Dica: também dá pra chamar direto no WhatsApp.",
+    "whatsAppLinkText": "Abrir WhatsApp"
+  },
+  "booking": {
+    "title": "Solicitar orçamento",
+    "description": "Preencha e retornamos rápido com disponibilidade e valores.",
+    "nameLabel": "Seu nome",
+    "namePlaceholder": "Seu nome",
+    "whatsappLabel": "WhatsApp",
+    "whatsappPlaceholder": "(11) 99999-9999",
+    "emailLabel": "E-mail (opcional)",
+    "emailPlaceholder": "seu@email.com",
+    "cityLabel": "Cidade do evento",
+    "cityPlaceholder": "Ribeirão Preto",
+    "ufLabel": "UF",
+    "ufPlaceholder": "SP",
+    "eventDateLabel": "Data do evento",
+    "eventTypeLabel": "Tipo de evento",
+    "eventTypePlaceholder": "Selecione o tipo",
+    "messageLabel": "Detalhes do evento",
+    "messagePlaceholder": "Estrutura, público esperado, horário, necessidades técnicas...",
+    "submitText": "Pedir orçamento",
+    "loadingText": "Enviando...",
+    "successText": "Recebido! Vamos te responder com disponibilidade e valores.",
+    "errorText": "O formulário não pôde ser salvo agora, mas abri seu WhatsApp com a mensagem pronta.",
+    "privacyText": "Seus dados são usados apenas para retorno do orçamento."
+  },
+  "footer": {
+    "navTitle": "Navegação",
+    "fanBusinessTitle": "Fã & Business",
+    "contactTitle": "Contato",
+    "whatsappLabel": "WhatsApp Booking",
+    "copyrightText": "Todos os direitos reservados.",
+    "privacyText": "Privacidade",
+    "termsText": "LGPD"
+  }
+}

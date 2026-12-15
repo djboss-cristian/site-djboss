@@ -1,0 +1,6 @@
+# Coloque aqui o vídeo cinematográfico do Hero:
+# dj-boss-cinematic.mp4
+#
+# Requisitos recomendados: H.264, 1080p ou 720p, sem áudio relevante (o site toca muted),
+# loop-friendly, ~10-20s, < 8MB se possível para boa performance.
+# Fallback: o Hero usa o poster /images/hero/hero-poster.jpg ou o gradiente cinematográfico.

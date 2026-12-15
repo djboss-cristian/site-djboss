@@ -1,0 +1,80 @@
+{
+  "sections": {
+    "hero": true,
+    "upcomingShows": true,
+    "release": true,
+    "map": true,
+    "bookingCta": true,
+    "galleryPreview": true,
+    "fanclub": true,
+    "about": true,
+    "faq": true,
+    "testimonials": true
+  },
+  "banner": {
+    "enabled": false,
+    "text": "Novo lançamento em breve — faça o pré-save!",
+    "link": "/lancamento",
+    "linkText": "Ouvir agora"
+  },
+  "about": {
+    "title": "Sobre o DJ BOSS",
+    "subtitle": "A energia que virou movimento no agro.",
+    "bio": "DJ BOSS é o nome por trás do megahit 'Mega do Agro'. Com mais de 170 milhões de views e 3,5 milhões de ouvintes mensais no Spotify, ele leva o Megafunk e o Agronejo para as maiores arenas do Brasil. São 16 shows por mês, turnê nacional pelo circuito agro — do rodeio à festa de peão, da feira à casa noturna. Cada apresentação é construída para virar memória: som pesado, identidade forte e conexão real com o público.",
+    "highlights": [
+      "170M+ views no YouTube",
+      "3,5M ouvintes mensais no Spotify",
+      "16 shows por mês na turnê nacional",
+      "Referência do Megafunk e Agronejo"
+    ],
+    "image": "/images/djboss-about.jpg",
+    "imageAlt": "DJ BOSS no palco"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "subtitle": "Tudo o que contratantes e fãs precisam saber.",
+    "items": [
+      {
+        "q": "Como contrato o DJ BOSS para meu evento?",
+        "a": "Preencha o formulário na página Contratar ou chame no WhatsApp. Retornamos em até 24h com disponibilidade e valores."
+      },
+      {
+        "q": "Quais tipos de evento o DJ BOSS atende?",
+        "a": "Rodeios, festas agro, feiras, casas noturnas, shows, festivais, eventos corporativos e particulares."
+      },
+      {
+        "q": "O press kit e o rider técnico estão disponíveis?",
+        "a": "Sim. Na página Contratar você baixa o press kit (PDF) e o rider técnico."
+      },
+      {
+        "q": "Como peço o DJ BOSS na minha cidade?",
+        "a": "Use o bloco 'Peça o DJ BOSS na sua cidade' na Home ou na Agenda. Seu pedido entra no ranking de demanda."
+      },
+      {
+        "q": "Como entro no fã clube?",
+        "a": "Cadastre-se na página Fã Clube. Você recebe aviso de show na sua cidade, pré-saves e novidades."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Quem já viveu o show",
+    "subtitle": "Energia que o público lembra.",
+    "items": [
+      {
+        "name": "Organizador — Rodeio Show",
+        "city": "Ribeirão Preto / SP",
+        "quote": "Pista cheia do começo ao fim. O DJ BOSS entregou muito além do esperado."
+      },
+      {
+        "name": "Produtor — Festa Agro",
+        "city": "Goiânia / GO",
+        "quote": "Profissionalismo e energia de arena. O público pediu bis."
+      },
+      {
+        "name": "Contratante — Casa Noturna",
+        "city": "Uberlândia / MG",
+        "quote": "Som que conecta com o agro de verdade. Voltaremos a contratar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "gallery-1",
+    "title": "Rodeio Show Ribeirão Preto 2025",
+    "date": "2025-11-15",
+    "city": "Ribeirão Preto",
+    "state": "SP",
+    "photos": [
+      "/images/galleries/ribeirao-1.jpg",
+      "/images/galleries/ribeirao-2.jpg",
+      "/images/galleries/ribeirao-3.jpg",
+      "/images/galleries/ribeirao-4.jpg",
+      "/images/galleries/ribeirao-5.jpg",
+      "/images/galleries/ribeirao-6.jpg"
+    ]
+  },
+  {
+    "id": "gallery-2",
+    "title": "Arena Barretos - Festa do Peão",
+    "date": "2025-10-20",
+    "city": "Barretos",
+    "state": "SP",
+    "photos": [
+      "/images/galleries/barretos-1.jpg",
+      "/images/galleries/barretos-2.jpg",
+      "/images/galleries/barretos-3.jpg",
+      "/images/galleries/barretos-4.jpg"
+    ]
+  },
+  {
+    "id": "gallery-3",
+    "title": "Goiânia Agro Show",
+    "date": "2025-12-05",
+    "city": "Goiânia",
+    "state": "GO",
+    "photos": [
+      "/images/galleries/goiania-1.jpg",
+      "/images/galleries/goiania-2.jpg",
+      "/images/galleries/goiania-3.jpg",
+      "/images/galleries/goiania-4.jpg",
+      "/images/galleries/goiania-5.jpg"
+    ]
+  },
+  {
+    "id": "gallery-4",
+    "title": "Bastidores - Estúdio Boss Records",
+    "date": "2026-01-10",
+    "city": "São Paulo",
+    "state": "SP",
+    "photos": [
+      "/images/galleries/estudio-1.jpg",
+      "/images/galleries/estudio-2.jpg",
+      "/images/galleries/estudio-3.jpg"
+    ]
+  }
+]

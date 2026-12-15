@@ -1,0 +1,27 @@
+# Cloudflare Workers/Pages Configuration
+# Documentação: https://developers.cloudflare.com/workers/wrangler/configuration/
+
+name = "djboss-site"
+compatibility_date = "2024-12-09"
+compatibility_flags = ["nodejs_compat"]
+
+# Variáveis de ambiente (não coloque segredos aqui em produção - use o dashboard)
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://djboss.com.br"
+
+# Binding do Cloudflare D1 (banco de dados)
+# Para configurar:
+# 1. Crie o banco: wrangler d1 create djboss-db
+# 2. Cole o database_id abaixo (será gerado pelo comando)
+# 3. Ou configure pelo Dashboard: Workers & Pages > seu projeto > Settings > Bindings > D1 databases
+
+[[d1_databases]]
+binding = "DB"
+database_name = "djboss-db"
+# database_id = "<COLE_O_ID_GERADO_AQUI>"
+# preview_database_id = "<ID_PREVIEW_OPCIONAL>"
+
+# Rotas (para Pages com domínio customizado)
+# [[routes]]
+# pattern = "djboss.com.br"
+# custom_domain = true

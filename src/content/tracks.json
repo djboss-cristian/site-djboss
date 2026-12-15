@@ -1,0 +1,68 @@
+[
+  {
+    "id": "track-1",
+    "title": "Mega do Agro",
+    "coverUrl": "/images/covers/mega-do-agro.jpg",
+    "releaseDate": "2026-03-15",
+    "spotifyUrl": "https://open.spotify.com/track/example1",
+    "embedUrl": "https://open.spotify.com/embed/track/example1",
+    "youtubeUrl": "https://youtube.com/watch?v=example1",
+    "deezerUrl": "https://deezer.com/track/example1",
+    "isFocus": true
+  },
+  {
+    "id": "track-2",
+    "title": "Funk no Celeiro",
+    "coverUrl": "/images/covers/funk-no-celeiro.jpg",
+    "releaseDate": "2026-02-10",
+    "spotifyUrl": "https://open.spotify.com/track/example2",
+    "embedUrl": "https://open.spotify.com/embed/track/example2",
+    "youtubeUrl": "https://youtube.com/watch?v=example2",
+    "deezerUrl": "https://deezer.com/track/example2",
+    "isFocus": false
+  },
+  {
+    "id": "track-3",
+    "title": "Bota pra Ferver",
+    "coverUrl": "/images/covers/bota-pra-ferver.jpg",
+    "releaseDate": "2025-12-20",
+    "spotifyUrl": "https://open.spotify.com/track/example3",
+    "embedUrl": "https://open.spotify.com/embed/track/example3",
+    "youtubeUrl": "https://youtube.com/watch?v=example3",
+    "deezerUrl": "https://deezer.com/track/example3",
+    "isFocus": false
+  },
+  {
+    "id": "track-4",
+    "title": "Agro é Pop",
+    "coverUrl": "/images/covers/agro-e-pop.jpg",
+    "releaseDate": "2025-11-05",
+    "spotifyUrl": "https://open.spotify.com/track/example4",
+    "embedUrl": "https://open.spotify.com/embed/track/example4",
+    "youtubeUrl": "https://youtube.com/watch?v=example4",
+    "deezerUrl": "https://deezer.com/track/example4",
+    "isFocus": false
+  },
+  {
+    "id": "track-5",
+    "title": "No Talento",
+    "coverUrl": "/images/covers/no-talento.jpg",
+    "releaseDate": "2025-10-15",
+    "spotifyUrl": "https://open.spotify.com/track/example5",
+    "embedUrl": "https://open.spotify.com/embed/track/example5",
+    "youtubeUrl": "https://youtube.com/watch?v=example5",
+    "deezerUrl": "https://deezer.com/track/example5",
+    "isFocus": false
+  },
+  {
+    "id": "track-6",
+    "title": "Piseiro do Boss",
+    "coverUrl": "/images/covers/piseiro-do-boss.jpg",
+    "releaseDate": "2025-09-20",
+    "spotifyUrl": "https://open.spotify.com/track/example6",
+    "embedUrl": "https://open.spotify.com/embed/track/example6",
+    "youtubeUrl": "https://youtube.com/watch?v=example6",
+    "deezerUrl": "https://deezer.com/track/example6",
+    "isFocus": false
+  }
+]

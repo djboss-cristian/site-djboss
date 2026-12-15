@@ -1,0 +1,9 @@
+# Coloque aqui as mídias do Hero (DJ BOSS)
+# hero-poster.jpg          -> poster/fallback do vídeo
+# artist-main.jpg          -> foto principal do artista (camada da frente)
+# ambient-01.jpg           -> foto ambiente secundária (fundo)
+# ambient-02.jpg           -> foto ambiente secundária (fundo)
+# ambient-03.jpg           -> foto ambiente secundária (fundo)
+#
+# Caminho do vídeo cinematográfico: /public/videos/dj-boss-cinematic.mp4
+# Quando os arquivos estiverem aqui, o Hero os usa automaticamente.

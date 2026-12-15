@@ -1,0 +1,37 @@
+[
+  {
+    "id": "video-1",
+    "title": "Mega do Agro - Clipe Oficial",
+    "youtubeUrl": "https://youtube.com/watch?v=example-clip1",
+    "category": "clipe",
+    "thumbnail": "/images/thumbnails/mega-do-agro-clip.jpg"
+  },
+  {
+    "id": "video-2",
+    "title": "Aftermovie - Rodeio Show Ribeirão Preto",
+    "youtubeUrl": "https://youtube.com/watch?v=example-after1",
+    "category": "aftermovie",
+    "thumbnail": "/images/thumbnails/after-ribeirao.jpg"
+  },
+  {
+    "id": "video-3",
+    "title": "Bastidores: Produção do Mega do Agro",
+    "youtubeUrl": "https://youtube.com/watch?v=example-bts1",
+    "category": "bastidor",
+    "thumbnail": "/images/thumbnails/bts-mega.jpg"
+  },
+  {
+    "id": "video-4",
+    "title": "DJ BOSS Live na Arena Barretos",
+    "youtubeUrl": "https://youtube.com/watch?v=example-live1",
+    "category": "aftermovie",
+    "thumbnail": "/images/thumbnails/live-barretos.jpg"
+  },
+  {
+    "id": "video-5",
+    "title": "Funk no Celeiro - Clipe Oficial",
+    "youtubeUrl": "https://youtube.com/watch?v=example-clip2",
+    "category": "clipe",
+    "thumbnail": "/images/thumbnails/funk-celeiro.jpg"
+  }
+]

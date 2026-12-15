@@ -1,0 +1,46 @@
+[
+  {
+    "id": "show-1",
+    "date": "2026-04-17",
+    "city": "Ribeirão Preto",
+    "state": "SP",
+    "venue": "Rodeio Show",
+    "status": "confirmado",
+    "ticketUrl": "#",
+    "lat": -21.1775,
+    "lng": -47.8103
+  },
+  {
+    "id": "show-2",
+    "date": "2026-04-18",
+    "city": "Barretos",
+    "state": "SP",
+    "venue": "Arena Barretos",
+    "status": "confirmado",
+    "ticketUrl": "#",
+    "lat": -20.5578,
+    "lng": -48.5689
+  },
+  {
+    "id": "show-3",
+    "date": "2026-04-24",
+    "city": "Goiânia",
+    "state": "GO",
+    "venue": "Agro Show",
+    "status": "em-breve",
+    "ticketUrl": "#",
+    "lat": -16.6869,
+    "lng": -49.2648
+  },
+  {
+    "id": "show-4",
+    "date": "2026-04-25",
+    "city": "Uberlândia",
+    "state": "MG",
+    "venue": "Mega Festa",
+    "status": "em-breve",
+    "ticketUrl": "#",
+    "lat": -18.9186,
+    "lng": -48.2772
+  }
+]

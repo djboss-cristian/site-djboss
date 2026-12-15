@@ -1,0 +1,24 @@
+{
+  "title": "Press Kit DJ BOSS 2026",
+  "version": "2026.1",
+  "fileUrl": "/presskit/presskit-djboss.pdf",
+  "images": [
+    "/presskit/djboss-logo.png",
+    "/presskit/djboss-photo-1.jpg",
+    "/presskit/djboss-photo-2.jpg",
+    "/presskit/djboss-photo-3.jpg"
+  ],
+  "riderUrl": "/presskit/rider-tecnico-djboss.pdf",
+  "bio": "DJ BOSS é o nome por trás do megahit 'Mega do Agro'. Com mais de 170 milhões de views e 3,5 milhões de ouvintes mensais no Spotify, ele leva o Megafunk e o Agronejo para as maiores arenas do Brasil. 16 shows por mês, turnê nacional pelo circuito agro.",
+  "achievements": [
+    "170M+ views no YouTube",
+    "3,5M ouvintes mensais no Spotify",
+    "16 shows/mês na turnê nacional",
+    "Presença nas maiores festas agro do Brasil"
+  ],
+  "contacts": {
+    "booking": "booking@djboss.com.br",
+    "whatsapp": "5511999999999",
+    "manager": "manager@djboss.com.br"
+  }
+}
