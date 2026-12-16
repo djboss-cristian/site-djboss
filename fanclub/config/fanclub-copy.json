@@ -1,0 +1,13 @@
+{
+  "_comment": "Textos que o site/app pode usar. Gere/ajuste com base em fanclub.config.json.",
+  "pt-BR": {
+    "signupWelcome": "Bem-vindo à Base BOSS! Você ganhou 100 Moedas BOSS e sua carteirinha já está pronta.",
+    "howToEarn": "Como ganhar Moedas BOSS",
+    "missionsTitle": "Missões da semana",
+    "storeTitle": "Loja do clube",
+    "rankTitle": "Seu nível",
+    "seasonTitle": "Temporada BOSS",
+    "fanCamTitle": "Fan Cam",
+    "legalDisclaimerShort": "Moedas BOSS são virtuais e não têm valor monetário."
+  }
+}

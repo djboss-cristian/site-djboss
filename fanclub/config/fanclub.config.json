@@ -1,0 +1,61 @@
+{
+  "_comment": "EDITE AQUI: todos os nomes e categorias do Fan Club. Não precisa mexer no código.",
+  "brand": {
+    "artistName": "DJ BOSS",
+    "genre": "Mega Funk",
+    "fanClubName": "Base BOSS",
+    "fanClubTagline": "O clube dos que sentem o grave"
+  },
+  "currency": {
+    "name": "Moedas BOSS",
+    "code": "BOSS",
+    "symbol": "B$",
+    "description": "Moeda virtual do clube (não financeira). Serve para resgatar recompensas e experiências."
+  },
+  "levels": [
+    { "id": "level_1", "order": 1, "name": "Base do Set", "xpMin": 0, "xpMax": 199, "unlocks": ["Carteirinha digital", "Acesso ao Cofre (conteúdo básico)"] },
+    { "id": "level_2", "order": 2, "name": "Paredão Ativo", "xpMin": 200, "xpMax": 599, "unlocks": ["Moldura de avatar exclusiva", "Participar de enquetes especiais"] },
+    { "id": "level_3", "order": 3, "name": "Caixa Pesada", "xpMin": 600, "xpMax": 1499, "unlocks": ["Prioridade em filas de vídeo/carta", "Acesso antecipado a prévias (quando liberado)"] },
+    { "id": "level_4", "order": 4, "name": "Rei do Rolê", "xpMin": 1500, "xpMax": 2999, "unlocks": ["Badge raro de temporada", "Vaga preferencial em lives com vagas limitadas"] },
+    { "id": "level_5", "order": 5, "name": "Lenda BOSS", "xpMin": 3000, "xpMax": null, "unlocks": ["Hall da Fama", "Participar de decisões especiais"] }
+  ],
+  "seasons": {
+    "name": "Temporada BOSS",
+    "duration": "monthly",
+    "resetMonthly": true,
+    "topReward": "Selo Top da Temporada + destaque no mural"
+  },
+  "fanCategories": [
+    { "id": "novato", "label": "Novato", "description": "Recém-chegado ao clube", "autoAssign": "onSignup" },
+    { "id": "ativo", "label": "Ativo", "description": "Participa com frequência (missões, mural, eventos)", "criteria": "engagement_weekly" },
+    { "id": "super_fa", "label": "Super Fã", "description": "Alta dedicação (envios, eventos, indicação)", "criteria": "manual_or_threshold" },
+    { "id": "veterano", "label": "Veterano", "description": "Membro há muito tempo", "criteria": "account_age_months_12" },
+    { "id": "embaixador", "label": "Embaixador", "description": "Representa a comunidade/região (convidado)", "criteria": "manual" }
+  ],
+  "engagementBuckets": {
+    "dailyLogin": { "label": "Login do dia", "xp": 5, "coins": 0, "dailyCap": 1 },
+    "readExclusive": { "label": "Conteúdo exclusivo até o fim", "xp": 15, "coins": 2, "dailyCap": 3 },
+    "quizWeek": { "label": "Quiz da Semana", "xp": 30, "coins": 10, "weeklyCap": 1 },
+    "pollVote": { "label": "Votar em enquete", "xp": 10, "coins": 2, "dailyCap": 2 },
+    "comment": { "label": "Comentar no mural", "xp": 10, "coins": 1, "dailyCap": 3 },
+    "liveEvent": { "label": "Participar de evento/watch party", "xp": 50, "coins": 15, "perEventCap": 1 },
+    "referralCompleted": { "label": "Indicar amigo que completa cadastro", "xp": 100, "coins": 30, "noCap": true },
+    "downloadMaterial": { "label": "Baixar material (wallpaper/kit)", "xp": 5, "coins": 0, "dailyCap": 5 }
+  },
+  "rewards": {
+    "storeTiers": ["lojinha", "drop_limitado", "conquista", "lendario"],
+    "examples": [
+      { "name": "Chaveiro oficial", "tier": "lojinha", "costCoins": 500, "type": "physical" },
+      { "name": "Wallpaper exclusivo", "tier": "lojinha", "costCoins": 80, "type": "digital" },
+      { "name": "Ingresso de sorteio (1 cupom)", "tier": "conquista", "costCoins": 50, "type": "entry" },
+      { "name": "Camarim vitalício", "tier": "lendario", "costCoins": null, "type": "experience", "note": "Prêmio anual, regras legais obrigatórias" }
+    ]
+  },
+  "legalNotes": [
+    "Sorteios com prêmio de valor: validar regulamentação SPA/MF (Lei 5.768/71, Lei 13.756/18) e consultoria jurídica antes de lançar.",
+    "“Camarim vitalício” é compromisso de longo prazo; formalizar termos.",
+    "UGC (Fan Cam): obter cessão de imagem/uso comercial por escrito (art. 20 CC, Lei 9.610/98) antes de publicar.",
+    "LGPD: consentimento registrado para cadastro, UGC e comunicação."
+  ],
+  "customizeInstructions": "Edite este arquivo para mudar nomes. Após editar, rode o script 'fanclub:build-copy' (quando existir) para atualizar textos no site, ou ajuste manualmente conforme docs/COPY_GUIDE.md."
+}
