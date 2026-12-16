@@ -18,7 +18,7 @@ NEXT_PUBLIC_SITE_URL = "https://djboss.com.br"
 [[d1_databases]]
 binding = "DB"
 database_name = "djboss-db"
-# database_id = "<COLE_O_ID_GERADO_AQUI>"
+database_id = "e359b49b-23ca-4cee-98bf-ad55c259ea05"
 # preview_database_id = "<ID_PREVIEW_OPCIONAL>"
 
 # Rotas (para Pages com domínio customizado)
