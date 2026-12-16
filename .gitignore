@@ -22,7 +22,36 @@
 
 # misc
 .DS_Store
+Thumbs.db
 *.pem
+*.key
+*.p12
+
+# python (residuo de outros projetos nao deve ser versionado)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# build / dist / cache
+dist/
+.cache/
+
+# untracked-file patterns (Prompt 2)
+*.log
+*.tmp
+*_old*
+*_bak*
+*_copy*
+
+# large unnecessary binaries (media pesada vai por URL/release, nao git)
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.mov
+*.avi
+*.mkv
 
 # debug
 npm-debug.log*
@@ -31,7 +60,9 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
+.env
+.env.*
+!.env.example
 
 # vercel
 .vercel
