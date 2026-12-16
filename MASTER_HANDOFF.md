@@ -1,10 +1,13 @@
 # MASTER HANDOFF — Site (Site Oficial DJ BOSS + Fan Club)
 
-- **Versão do documento:** 1.0 (unificado)
+- **Versão do documento:** 1.1 (unificado + preparo git)
 - **Gerado em:** 2026-12-15 (unificação dos handoffs)
+- **Atualizado em:** 2026-12-15 (preparo de publicação no GitHub — sem push nesta sessão de agente)
 - **Pasta canônica:** `C:\0_Dev\Site` (raiz = Site Oficial; subpasta `fanclub/` = Fan Club)
 - **Package name declarado:** `site-djboss` (raiz)
-- **Repo GitHub:** `github.com/djboss-cristian/site-djboss` (remote da origem; `.git` **não** foi movido nesta etapa — ver §7, S-2)
+- **Repo GitHub oficial:** `https://github.com/djboss-cristian/site-djboss.git` (remote `origin`, confirmado)
+- **Branch:** `main` (tracking `origin/main`)
+- **Último commit local (no momento desta atualização):** ver `git log --oneline -1` (push pendente de confirmação do usuário)
 - **Domínio alvo:** `djboss.com.br`
 - **Sessão/plataforma de origem:** Claude Code (desktop), tarefa de organização em `C:\0_Dev`
 
@@ -78,7 +81,8 @@
 ## 7. Conflitos resolvidos, fontes e pendências de organização
 
 - **S-1 (escopo duplo resolvido):** a fonte cobre Site + Fan Club. Como ambos vivem em `C:\0_Dev\Site` (raiz + `fanclub/`), este canônico único os mantém em seções próprias (§2A/§2B, §3) — **sem misturar** com os outros 5 projetos.
-- **S-2 (.git não movido):** na consolidação anterior, o conteúdo de `C:\CLAUDE\site-djboss` foi movido para `C:\0_Dev\Site` **exceto** `.git/`, `node_modules/` e `.next/` (estes ficaram na origem; backup integral em `_backup_pre\2026-12-15\site-djboss\`). O `.git` (remote `site-djboss`) deve ser movido/valido na conclusão da consolidação de código — **pendência registrada, não executada nesta etapa**.
+- **S-2 (.git validado):** o `.git` desta pasta existe e aponta para `https://github.com/djboss-cristian/site-djboss.git` (origin, main). Observação: `node_modules/` e `.next/` não estão nesta cópia (instalados localmente para validação; ignorados pelo git).  
+- **S-4 (2026-12-15, pre-push):** verificação de resíduos cruzados = LIMPO (sem evidência dos outros 5 projetos). `npm run build` passou (18 rotas). `npm run lint` falha por 74 erros pré-existentes em `src/` (não introduzidos nesta tarefa). Histórico/working tree sem segredos commitados. `.gitignore` normalizado e `.env.example` adicionado. Backup idêntico `fan-club-dj-boss-estrategia_backup_20261210.md` removido. Pasta vazia `C:CLAUDEsite-djbosssrccontent` (nome malformado) ficou na raiz — **remoção manual necessária** (a ferramenta de agente bloqueou o rmdir por segurança). Push não executado pela sessão de agente.
 - **S-3 (logs mantidos):** `REGISTRO-SESSION.md` e `fanclub/docs/SESSION_LOG.md` não são handoffs e permanecem nos lugares atuais.
 
 ### Fontes unificadas (1) → quarentena
@@ -94,3 +98,4 @@ Destino: `C:\0_Dev\_quarentena_handoffs\2026-12-15\Site\<nome>__<origem>\`.
 | Versão | Data | Origem | Observação |
 |---|---|---|---|
 | 1.0 | 2026-12-15 | Unificação (Fase 2 de handoffs) | Base: HANDOFF MESTRE (Site + Fan Club); original na quarentena; `.git` pendente (S-2) |
+| 1.1 | 2026-12-15 | Preparo git/publicação | Recon OK (remote oficial confirmado). .gitignore/.env.example normalizados; docs/handoff/fanclub commitados localmente; build passou; lint pré-existente falhando; sem segredos no histórico; push pendente de execução pelo usuário (PowerShell) |
