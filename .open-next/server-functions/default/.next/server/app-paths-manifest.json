@@ -1,0 +1,20 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/agenda/page": "app/agenda/page.js",
+  "/api/admin/bookings/route": "app/api/admin/bookings/route.js",
+  "/api/admin/fans/route": "app/api/admin/fans/route.js",
+  "/api/admin/show-requests/route": "app/api/admin/show-requests/route.js",
+  "/api/booking/route": "app/api/booking/route.js",
+  "/api/fans/route": "app/api/fans/route.js",
+  "/api/show-request/route": "app/api/show-request/route.js",
+  "/contratante/page": "app/contratante/page.js",
+  "/faclube/page": "app/faclube/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/fotos/page": "app/fotos/page.js",
+  "/lancamento/page": "app/lancamento/page.js",
+  "/musica/page": "app/musica/page.js",
+  "/page": "app/page.js",
+  "/videos/page": "app/videos/page.js"
+}

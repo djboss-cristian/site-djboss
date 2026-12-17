@@ -1,18 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
-
-function getDb() {
-  const anyGlobal = globalThis as any;
-  return anyGlobal?.process?.env?.DB || anyGlobal?.__env__?.DB || null;
-}
-
-function unauthorized() {
-  return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
-}
+import { checkAdmin } from "@/lib/adminAuth";
+import { getDb } from "@/lib/db";
 
 export async function GET(req: NextRequest) {
-  const password = process.env.ADMIN_PASSWORD || "";
-  const header = req.headers.get("x-admin-password") || "";
-  if (!password || header !== password) return unauthorized();
+  const denied = checkAdmin(req);
+  if (denied) return denied;
 
   const db = getDb();
   if (!db) return NextResponse.json({ items: [], ranking: [], source: "no-db" });

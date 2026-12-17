@@ -1,0 +1,20 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/agenda/page": "/agenda",
+  "/api/admin/bookings/route": "/api/admin/bookings",
+  "/api/admin/fans/route": "/api/admin/fans",
+  "/api/admin/show-requests/route": "/api/admin/show-requests",
+  "/api/booking/route": "/api/booking",
+  "/api/fans/route": "/api/fans",
+  "/api/show-request/route": "/api/show-request",
+  "/contratante/page": "/contratante",
+  "/faclube/page": "/faclube",
+  "/favicon.ico/route": "/favicon.ico",
+  "/fotos/page": "/fotos",
+  "/lancamento/page": "/lancamento",
+  "/musica/page": "/musica",
+  "/page": "/",
+  "/videos/page": "/videos"
+}

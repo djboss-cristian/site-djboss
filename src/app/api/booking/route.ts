@@ -1,11 +1,17 @@
 import { NextRequest, NextResponse } from "next/server";
-
-function getDb() {
-  const anyGlobal = globalThis as any;
-  return anyGlobal?.process?.env?.DB || anyGlobal?.__env__?.DB || null;
-}
+import { getDb } from "@/lib/db";
+import { getClientIp, take } from "@/lib/rateLimit";
 
 export async function POST(req: NextRequest) {
+  // Anti-spam: 10 envios por IP a cada 10 minutos.
+  const attempt = take(`booking:${getClientIp(req)}`, 10, 10 * 60 * 1000);
+  if (!attempt.ok) {
+    return NextResponse.json(
+      { ok: false, error: "Muitos envios. Aguarde alguns minutos." },
+      { status: 429, headers: { "Retry-After": String(attempt.retryAfter) } }
+    );
+  }
+
   const body = (await req.json().catch(() => ({}))) as any;
   const name = (body.name || "").trim().slice(0, 120);
   const whatsapp = (body.whatsapp || "").trim().slice(0, 40);
@@ -26,9 +32,6 @@ export async function POST(req: NextRequest) {
   }
 
   try {
-    await db.prepare(
-      "CREATE TABLE IF NOT EXISTS booking_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, whatsapp TEXT, email TEXT, city TEXT, uf TEXT, event_date TEXT, event_type TEXT, message TEXT, created_at TEXT DEFAULT (datetime('now')))"
-    ).run();
     await db.prepare(
       "INSERT INTO booking_requests (name, whatsapp, email, city, uf, event_date, event_type, message) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
     ).bind(name, whatsapp, email, city, uf, eventDate, eventType, message).run();

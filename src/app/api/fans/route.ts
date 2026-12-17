@@ -1,13 +1,19 @@
 import { NextRequest, NextResponse } from "next/server";
+import { getDb } from "@/lib/db";
+import { getClientIp, take } from "@/lib/rateLimit";
 
 type Fan = { name: string; whatsapp: string; city: string; uf: string };
 
-function getDb() {
-  const anyGlobal = globalThis as any;
-  return anyGlobal?.process?.env?.DB || anyGlobal?.__env__?.DB || null;
-}
-
 export async function POST(req: NextRequest) {
+  // Anti-spam: 10 cadastros por IP a cada 10 minutos.
+  const attempt = take(`fans:${getClientIp(req)}`, 10, 10 * 60 * 1000);
+  if (!attempt.ok) {
+    return NextResponse.json(
+      { ok: false, error: "Muitos envios. Aguarde alguns minutos." },
+      { status: 429, headers: { "Retry-After": String(attempt.retryAfter) } }
+    );
+  }
+
   const body = (await req.json().catch(() => ({}))) as Fan;
   const name = (body.name || "").trim().slice(0, 120);
   const whatsapp = (body.whatsapp || "").trim().slice(0, 40);
@@ -24,9 +30,6 @@ export async function POST(req: NextRequest) {
   }
 
   try {
-    await db.prepare(
-      "CREATE TABLE IF NOT EXISTS fans (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, whatsapp TEXT, city TEXT, uf TEXT, created_at TEXT DEFAULT (datetime('now')))"
-    ).run();
     await db.prepare(
       "INSERT INTO fans (name, whatsapp, city, uf) VALUES (?, ?, ?, ?)"
     ).bind(name, whatsapp, city, uf).run();
